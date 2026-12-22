@@ -1,0 +1,6 @@
+{
+  "name": "VeriPress",
+  "description": "A crowdsourced fact-checking platform featuring an editorial login portal, AI-assisted claim summarization and auto-tagging, community authenticity voting, and contributor reputation tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
